@@ -1,0 +1,3 @@
+- insert:
+    - id: xpay-payments
+      name: dsh-plugin-xpay-payments
