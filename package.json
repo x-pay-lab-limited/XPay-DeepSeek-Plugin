@@ -1,0 +1,48 @@
+{
+  "name": "dsh-plugin-xpay-payments",
+  "version": "1.0.0",
+  "description": "XPay Payments: Base and BNB x402 capabilities, payment requirement checks and exact budget calculations for DeepSeek Harness.",
+  "type": "module",
+  "main": "index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "lib",
+    "assets",
+    "cordis.patch.yml",
+    "README.md",
+    "PRIVACY.md",
+    "LICENSE"
+  ],
+  "author": "X PAY LAB LIMITED <listing@x-pay.llc>",
+  "license": "MIT",
+  "homepage": "https://app-x-pay.llc/deepseek/",
+  "keywords": [
+    "dsh-plugin",
+    "deepseek-harness",
+    "xpay",
+    "x402",
+    "payments",
+    "base",
+    "bnb"
+  ],
+  "engines": {
+    "node": ">=24.22.3",
+    "dsh": ">=0.3.0-rc.4 <0.4.0"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "peerDependencies": {
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4"
+  },
+  "devDependencies": {
+    "@deepseek-ai/cordis": "4.2.1",
+    "@deepseek-ai/dsh": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tool-registry-native": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tool-testkit": "0.3.0-rc.4",
+    "@deepseek-ai/dsh-tools": "0.3.0-rc.4"
+  }
+}
